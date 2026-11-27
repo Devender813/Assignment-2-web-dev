@@ -1,0 +1,257 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* General Styles */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #f4f5f7;
+    color: #222b38;
+    line-height: 1.6;
+}
+
+/* Header and Navigation */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #0754b8;
+    color: white;
+    text-align: center;
+    padding: 12px 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.site-header h1 {
+    margin: 0 0 5px;
+    font-size: 26px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #063f8b;
+}
+
+/* Sections */
+.section {
+    padding: 35px 20px;
+    text-align: center;
+    scroll-margin-top: 100px;
+}
+
+.section h2 {
+    color: #172b46;
+    margin-bottom: 20px;
+}
+
+hr {
+    border: 0;
+    border-top: 3px solid #d5d9df;
+    margin: 0;
+}
+
+/* Character Image */
+.profile-image {
+    display: block;
+    width: 220px;
+    height: 220px;
+    max-width: 70%;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    border: 5px solid #d5e5ff;
+    box-shadow: 0 5px 16px rgba(7, 84, 184, 0.16);
+}
+
+/* Student Details */
+.student-details {
+    color: #34465e;
+    margin-top: 15px;
+}
+
+/* Skills Table */
+table {
+    width: 90%;
+    max-width: 570px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+th,
+td {
+    border: 1px solid #7f9fca;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #0754b8;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eaf1fb;
+}
+
+tbody tr:hover {
+    background-color: #dce9fb;
+}
+
+/* Project Cards */
+.project-card {
+    width: 90%;
+    max-width: 570px;
+    margin: 15px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #e0e4eb;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
+}
+
+.project-card h3 {
+    margin-top: 0;
+}
+
+/* Contact Form */
+.contact-form {
+    width: 90%;
+    max-width: 570px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid #7f9fca;
+    padding: 15px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.form-row label {
+    text-align: center;
+    font-weight: 500;
+}
+
+input,
+textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #aeb8c6;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #8dbbff;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Buttons */
+button {
+    min-width: 150px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0754b8;
+    color: white;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #063f8b;
+}
+
+/* Footer */
+footer {
+    background-color: #0754b8;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    margin: 3px;
+}
+
+/* Fixed Back to Top Button */
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 18px;
+    background-color: #0754b8;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 5px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+}
+
+.back-to-top:hover {
+    background-color: #063f8b;
+}
+
+/* Responsive Design */
+@media (max-width: 560px) {
+    .section {
+        padding: 25px 12px;
+    }
+
+    nav a {
+        padding: 6px 8px;
+        font-size: 13px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .form-row label {
+        text-align: left;
+    }
+
+    .back-to-top {
+        right: 10px;
+        bottom: 10px;
+        font-size: 12px;
+    }
+}
